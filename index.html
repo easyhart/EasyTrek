@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EasyTrek – Find your happiness in Bali</title>
+<meta name="description" content="EasyTrek is a travel discovery site for Bali: search beaches and landmarks, see what is closest, and get directions in one tap.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="EasyTrek home"><img src="assets/logo.svg" alt="" width="36" height="36"><span>EasyTrek</span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="#destinations">Popular</a>
+      <a href="#nearby">Nearby</a>
+      <a href="#explore">Explore</a>
+      <a href="#about">About</a>
+      <a class="btn btn-sm" href="#search">Find a place</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.500a2.5 2.5 0 0 1 0 5z"/></svg>Denpasar, Bali</p>
+      <h1>Find your happiness with us.</h1>
+      <p class="lead">EasyTrek helps you pick the next beach, monument or sunset spot in Bali, and shows how far each one is from where you are.</p>
+      <div class="actions">
+        <a class="btn" href="#search">Explore destinations</a>
+        <a class="btn btn-ghost" href="#nearby">See what's nearby</a>
+      </div>
+    </div>
+    <div class="collage" aria-hidden="true">
+      <img class="arch a1" src="assets/images/palms.jpg" alt="">
+      <img class="arch a2" src="assets/images/jimbaran.jpg" alt="">
+      <img class="arch a3" src="assets/images/muaya.jpg" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="search-band" id="search" aria-labelledby="search-h">
+  <div class="wrap">
+    <h2 id="search-h">Where to next?</h2>
+    <form class="search" role="search" id="search-form">
+      <label class="sr" for="q">Search your destination</label>
+      <input id="q" type="search" placeholder="Search your destination, e.g. Sanur" autocomplete="off">
+      <button type="submit" aria-label="Search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.500-3.500"/></svg></button>
+    </form>
+    <div class="filters">
+      <div class="chips" role="group" aria-label="Filter by type">
+        <button class="chip on" data-cat="all" aria-pressed="true">All</button>
+        <button class="chip" data-cat="beach" aria-pressed="false">Beaches</button>
+        <button class="chip" data-cat="culture" aria-pressed="false">Landmarks</button>
+        <button class="chip" data-cat="saved" aria-pressed="false">Saved</button>
+      </div>
+      <label class="sort">Sort by
+        <select id="sort"><option value="near">Nearest first</option><option value="far">Farthest first</option><option value="name">Name A–Z</option></select>
+      </label>
+    </div>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="sec" id="destinations">
+  <div class="wrap">
+    <div class="head"><h2>Popular</h2><p>The two stretches of coast travellers save most.</p></div>
+    <div class="cards" id="popular"></div>
+  </div>
+</section>
+
+<section class="sec tint" id="nearby">
+  <div class="wrap">
+    <div class="head"><h2>Nearest places</h2><p>Measured from Denpasar, so you can plan around the drive.</p></div>
+    <ul class="list" id="nearby-list"></ul>
+  </div>
+</section>
+
+<section class="sec" id="explore">
+  <div class="wrap">
+    <div class="head"><h2>Explore a destination</h2><p>Pick a place to see what it is like and when to go.</p></div>
+    <div class="explore">
+      <div class="tabs" id="tabs" role="tablist" aria-label="Destinations"></div>
+      <article class="panel" id="panel" role="tabpanel" aria-live="polite"></article>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <h2>About EasyTrek</h2>
+      <p>EasyTrek started as a mobile travel app concept, designed screen by screen in Figma. The idea was simple: show people where they can go, how far it is, and give them a route in one tap.</p>
+      <p>This website carries that idea to the web, keeping the burnt-orange palette, the rounded shapes and the same short path from curiosity to directions.</p>
+      <dl class="facts">
+        <div><dt>5</dt><dd>destinations to start</dd></div>
+        <div><dt>1 tap</dt><dd>from card to route</dd></div>
+        <div><dt>Figma</dt><dd>to HTML, CSS and JS</dd></div>
+      </dl>
+    </div>
+    <div class="phones">
+      <figure><img src="assets/images/app-start.jpg" alt="EasyTrek mobile app welcome screen with the line Explore Exciting Places" loading="lazy"><figcaption>Welcome screen</figcaption></figure>
+      <figure><img src="assets/images/app-tour.jpg" alt="EasyTrek mobile app home screen with popular and nearest places" loading="lazy"><figcaption>Home screen</figcaption></figure>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot">
+    <a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="32" height="32"><span>EasyTrek</span></a>
+    <nav aria-label="Footer"><a href="#destinations">Popular</a><a href="#nearby">Nearby</a><a href="#explore">Explore</a><a href="#about">About</a></nav>
+    <p>Designed in Figma. Built with HTML, CSS and JavaScript.</p>
+    <p class="small">© <span id="yr"></span> EasyTrek Vacation. Portfolio project. Map links open Google Maps.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
